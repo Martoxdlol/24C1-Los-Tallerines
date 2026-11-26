@@ -2,6 +2,8 @@
 
 [https://taller-1-fiuba-rust.github.io/proyecto/24C1/proyecto.html](https://taller-1-fiuba-rust.github.io/proyecto/24C1/proyecto.html)
 
+Note: this isn't a perfect rust project but it was made by hand (no AI at all) and was one of my first large(ish) projects with it.
+
 ## Grupo
 
 Nombre del grupo: **"Los Tallerines"**
